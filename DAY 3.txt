@@ -1,0 +1,292 @@
+C:\Users\Ethnotech\Downloads\day3demo\data.txt>python
+Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> f = open("data.txt", "r", encoding="utf-8")
+>>> content = f.read()
+>>> print(content)
+hello lab 4
+
+>>> f = open("Main.txt", "r", encoding="utf-8")
+>>> content = f.read()
+>>> print(content)
+hello world
+
+>>> f = open("data.txt","r")
+>>> line1 = f.readline()
+>>> line2 = f.readline()
+>>> print(line1,line2)
+hello lab 4
+
+>>>
+>>> f = open("data.txt","r")
+>>> line1 = f.readline()
+>>> line2 = f.readline()
+>>> print(line1,line2)
+hello lab 4
+ good morning
+
+>>> f = open("fuit_collections.txt","r")
+Traceback (most recent call last):
+  File "<python-input-15>", line 1, in <module>
+    f = open("fuit_collections.txt","r")
+FileNotFoundError: [Errno 2] No such file or directory: 'fuit_collections.txt'
+>>> f = open("fruit_collections.txt","r")
+>>> line1 = f.readline()
+>>> line2 = f.readline()
+>>> print(line1,line2)
+orange
+ banana
+
+>>> f.(close)
+  File "<python-input-20>", line 1
+    f.(close)
+      ^
+SyntaxError: invalid syntax
+>>> f = open("output.txt","w", encoding = "utf-8")
+>>> f.write("hello\n")
+6
+>>> f.write("world\n")
+6
+>>> f = open("output.txt","w", encoding = "utf-8")
+>>> f.write("world\n")
+6
+>>> f.write("hello\n")
+6
+>>> f.close()
+>>> f = open("output.txt","w", encoding = "utf-8")
+>>> f.write("sanjay is very good boy\n")
+24
+>>> f.write("he is very innocent\n")
+20
+>>> f.close()
+>>> f = open("output.txt","r", encoding = "utf-8")
+>>> line1 = f.readline()
+>>> line2 = f.readline()
+>>> print(line1,line2)
+sanjay is very good boy
+ he is very innocent
+
+>>> f = open("output.txt", "w", encoding = "utf-8")
+>>> f.write("MITS-Deemeed To be University\n")
+30
+>>> f.close()
+>>> f = open("output.txt", "r", encoding = "utf-8")
+>>> content = f.read()
+>>> print(content)
+MITS-Deemeed To be University
+
+>>> f = open("output.txt","a")
+>>> f.write("Python is an experiment in how much freedom programmers need. Too much freedom a\
+nd nobody can read another's code; too little and expressiveness is endangered. – Guido van R\
+ossum This highlights Python’s balance between flexibility and readability, making it ideal f\
+or both beginners and experienced developers\n")
+311
+>>> f.close()
+>>> f = open("output.txt","r",encoding="utf-8")
+>>> content = f.read()
+>>> print(content)
+MITS-Deemeed To be University
+Python is an experiment in how much freedom programmers need. Too much freedom and nobody can read another's code; too little and expressiveness is endangered. – Guido van Rossum This highlights Python’s balance between flexibility and readability, making it ideal for both beginners and experienced developers
+
+>>> f = open("output.txt", "r", encoding = "utf-8")
+>>> f = open("output.txt", "w", encoding = "utf-8")
+>>> f.write("Python is an experiment in how much freedom programmers need. Too much freedom a\
+nd nobody can read another's code; too little and expressiveness is endangered. – Guido van R\
+ossum This highlights Python’s balance between flexibility and readability, making it ideal f\
+or both beginners and experienced developers\n")
+311
+>>> f.close()
+>>> print(f.closed)
+True
+>>> import os
+>>> if os.path.exists("data.txt"):
+...     print("yes it exists")
+...     else:
+...         print("not exists")
+...
+  File "<python-input-54>", line 3
+    else:
+    ^^^^
+SyntaxError: invalid syntax
+>>> import os
+...
+... if os.path.exists("data.txt"):
+...   print("yes it exists")
+... else:
+...   print("not exist")
+...
+yes it exists
+>>> import os
+...
+... if os.path.exists("data.txt"):
+...   print("yes it exists")
+...     else:
+...   print("not exist")
+...
+  File "<python-input-56>", line 5
+    else:
+IndentationError: unexpected indent
+>>>
+>>> import os
+...
+... if os.path.exists("data.txt"):
+...   print("yes it exists")
+... else:
+...   print("not exist")
+...
+yes it exists
+>>> if os.path.exists("data.txt"):
+...  print("yes exists")
+...  if os.path.exists("data787.txt"):
+...   print("file exists")
+...  else:
+...   print("not exists")
+... else:
+...  print("notexist")
+...
+yes exists
+not exists
+>>> if os.path.exists(r"C:\Users\Ethnotech\Documents\Virtual Machines"):
+...  print("yes exists")
+...  if os.path.exists("data787.txt"):
+...   print("file exists")
+...  else:
+...   print("not exists")
+... else:
+...  print("notexist")
+...
+yes exists
+not exists
+>>>
+>>>
+>>>
+>>>
+>>>
+>>> os.path.isfile("file name")
+False
+>>>
+>>> import os
+>>> if os.path.exists("fruit.txt")
+  File "<python-input-69>", line 1
+    if os.path.exists("fruit.txt")
+                                   ^
+SyntaxError: expected ':'
+>>> import os
+>>> if os.path.exists("fruit.txt"):
+...  os.remove("data.txt")
+... else:
+...  print("file not found")
+...
+file not found
+>>> if os.path.exists("fruit.txt"):
+...  os.remove("fruit.txt")
+... else:
+...  print("file not found")
+...
+file not found
+>>> if os.path.exists("fruit.txt"):
+...  os.remove("fruit.txt")
+...
+>>> os.path.isfile("fruit.txt")
+False
+>>> os.path.isdir("data.txt")
+False
+>>> with open("output.txt")
+  File "<python-input-76>", line 1
+    with open("output.txt")
+                           ^
+SyntaxError: expected ':'
+>>> with open("output.txt") as f:
+...  words = f.read().split()
+...  print(len(words))
+...
+46
+>>> name =input("enter your name")
+enter your name santosh
+>>> age = int(input("enter your age"))
+enter your age18
+>>>
+>>> operation = input("enter your operation:")
+enter your operation:addition
+>>> if operation == "addition
+  File "<python-input-82>", line 1
+    if operation == "addition
+                    ^
+SyntaxError: unterminated string literal (detected at line 1)
+>>> if operation == "addition":
+...  res = n1+n2
+...  print(res)
+...
+Traceback (most recent call last):
+  File "<python-input-83>", line 2, in <module>
+    res = n1+n2
+          ^^
+NameError: name 'n1' is not defined
+>>> n1,n2,operarion
+Traceback (most recent call last):
+  File "<python-input-84>", line 1, in <module>
+    n1,n2,operarion
+    ^^
+NameError: name 'n1' is not defined
+>>> n1
+Traceback (most recent call last):
+  File "<python-input-85>", line 1, in <module>
+    n1
+NameError: name 'n1' is not defined
+>>>
+>>> n1 = input("enter first number")
+enter first number2
+>>> n2 = input("enter second number")
+enter second number10
+>>> operation = ("enter your operation")
+>>> operation = input("enter your operation")
+enter your operationaddition
+>>> if operation == "addition":
+...  print(n1+n2):
+... else:
+...    print("not today")
+...
+  File "<python-input-91>", line 2
+    print(n1+n2):
+                ^
+SyntaxError: invalid syntax
+>>> n1 = input("enter n1:")
+... n2 = input("enter n2:")
+... operation = ("enter your operation:")
+... if operation == "addition":
+... print(n1+n2)
+... else:
+... print("not today")
+...
+  File "<python-input-92>", line 5
+    print(n1+n2)
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 4
+>>> n1 = input("enter n1:")
+... n2 = input("enter n2:")
+... operation = ("enter your operation:")
+... if operation == "addition":
+...  sum = n1+n2
+... print(sum)
+... else:
+... print("not today")
+...
+  File "<python-input-93>", line 7
+    else:
+    ^^^^
+SyntaxError: invalid syntax
+>>> n1 = float(input("enter n1: "))
+... n2 = float(input("enter n2: "))
+... operation = input("enter your operation: ")
+...
+... if operation == "addition":
+...     total = n1 + n2
+...     print(total)
+... else:
+...     print("not today")
+...
+enter n1: 5
+enter n2: 5
+enter your operation: addition
+10.0
+>>>
