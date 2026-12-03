@@ -1,0 +1,54 @@
+s="dhanush"
+print(s[0:7])
+print(s[1:7])
+print(s[2:7])
+print(s[3:7])
+print(s[4:7])
+print(s[5:7])
+print(s[6:7])
+print(s[:7])
+
+s="Amazingpython"
+print(s[0:5])
+print(s[::-1])
+
+s="malayalam"
+print(s[0:9])
+print(s[::-1])
+
+
+students=["mahesh","ideal","RC","sha","deva"]
+print(type(students))
+
+s="hello"
+print(type(s))
+
+nums=[222,90,4,98,623]
+nums.sort(reverse=True)
+print(nums)
+
+
+nums=[3,10,2,1]
+nums.sort()
+print(nums)
+
+nums=[23,45,56,76,66]
+nums.sort(reverse=True)
+print(nums[:2])
+
+a=[1,2]
+b=[3,4]
+merged = a+b
+print(merged)
+
+nums=[5,2,9,1,7,1,1,2]
+#nums.sort(reverse=Ture)
+nums.remove(1)
+print(nums)
+
+nums = [5, 2, 9, 7, 1, 1, 2]
+average = sum(nums) / len(nums)
+print(f"The average of the list is: {average}")
+
+nums=[3,5,2,381]
+max(nums)
